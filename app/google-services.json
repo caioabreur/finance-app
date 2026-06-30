@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058055083388",
+    "project_id": "com-example-financas-7f0fc",
+    "storage_bucket": "com-example-financas-7f0fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058055083388:android:5921604d0623a1b26540f9",
+        "android_client_info": {
+          "package_name": "com.example.financas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlm7Id9lB4Djj-zkIIUefwVn18_0xAdRE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
